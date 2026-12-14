@@ -15,7 +15,7 @@ This wiki page is dedicated for collecting information of SpacemiT SoC upstream 
 |-
 | Basic Silicon pkg || m/d || N/A || x || N/A || goumin ||
 |-
-| Basic Platform pkg || m/d || N/A || x || N/A || goumin ||
+| Basic Platform pkg || 12/08 || '''Review''' || [https://github.com/tianocore/edk2-platforms/pull/1091 PR#1091] || N/A || goumin ||
 |-
 | Clock || m/d || N/A || x || N/A || - ||
 |-
